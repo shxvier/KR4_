@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic[email]
+pytest
+pytest-asyncio
+httpx
+faker
+python-dotenv
+aiosqlite
